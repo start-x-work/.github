@@ -30,13 +30,14 @@ We are building the operating system for marketing decisions.
 ## 共通の約束 / What these tools do (and don't)
 
 - ✅ **する**: ローカルでの診断・下書き生成・表現の気づき・編集可能な成果物・人の承認
-- ❌ **しない**: SNS等への自動投稿・無人承認・APIキーやデータの外部送信・成果の保証
+- ❌ **しない**: SNS等への自動投稿・無人承認・APIキーや入力の保存・成果の保証
+- mos-video の Google Drive への納品は、利用者が自分で設定した先への送信です。運営は保存しません。
 
 ---
 
 ## 開発に参加する / Contributing
 
-各リポジトリは **Git Flow（`main` / `develop`）** で運用しています。変更は PR 経由で、CI を通してからマージします。詳細は各リポの `CONTRIBUTING.md` / `CLAUDE.md`（人間・AIエージェント共通の行動規範）を参照してください。
+公開の OSS は `main` と `feature/*` で運用します。`develop` は使いません。変更は PR 経由で、CI を通してからマージします。詳細は各リポの `AGENTS.md` を参照してください。
 
 ---
 
